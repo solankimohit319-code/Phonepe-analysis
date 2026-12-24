@@ -188,7 +188,7 @@ The project helped strengthen practical skills in:
 
 Aspiring Data Analyst
 
-**Skills:** Power BI | SQL | Excel | Python | Data Analytics
+**Skills:** Power BI | Excel | Data Analytics
 
 ---
 
