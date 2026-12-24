@@ -16,7 +16,7 @@ The objective is to transform raw transaction data into meaningful business insi
 - Identify the most valuable transaction service categories.
 - Analyze customer distribution by age group.
 - Identify top customers based on transaction value.
-- Compare weekday and weekend transaction behavior.
+- Compare weekday and weekend transaction behavior
 - Evaluate overall payment success rates.
 
 ## 🛠️ Tools & Technologies
